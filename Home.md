@@ -1,0 +1,1 @@
+Welcome to the AmbiencePlus wiki. This wiki will guide you through the usage of the AmbiencePlus mod. (TBD)
