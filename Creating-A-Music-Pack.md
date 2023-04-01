@@ -49,6 +49,8 @@ For example, if I want the song "Melody" to play while fishing, I would add:
 `event.fishing=Melody`
 
 (Don't include the '.mp3' when adding songs)
+
+You **MUST** include a song attached to "event.generic" for the mod to fall back on if no other songs are available, or you risk a crash. More information [here](https://github.com/cursedgerbil/AmbiencePlus/wiki/Game-Events#eventGeneric).
 Context on what to put for each of these is found below.
 
 ## Events and Event Types
