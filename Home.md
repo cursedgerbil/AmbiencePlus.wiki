@@ -11,7 +11,11 @@ To use AmbiencePlus, you need a music pack. You can create your own using this g
 Simply place the pack's "ambience_music" folder into your .minecraft directory.
 
 [Creating A Music Pack](https://github.com/cursedgerbil/AmbiencePlus/wiki/Creating-A-Music-Pack)
+
 [Porting A Music Pack](https://github.com/cursedgerbil/AmbiencePlus/wiki/Porting-A-Music-Pack)
+
 [Game Events](https://github.com/cursedgerbil/AmbiencePlus/wiki/Game-Events)
+
 [Adding Biome Music](https://github.com/cursedgerbil/AmbiencePlus/wiki/Adding-Biome-Music)
+
 [Adding Biome Tags Music](https://github.com/cursedgerbil/AmbiencePlus/wiki/Adding-Biome-Tags-Music)
