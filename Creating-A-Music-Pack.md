@@ -16,13 +16,13 @@ If that's confusing, your folder structure should look like this:
 
 - My Music Pack
     - ambience_music
-        - songs
+        - music
             - ExampleSong.mp3 file
         - ambience.properties file
 
 # Step 2: Songs
 
-You can place all the songs you wish to use in your music pack inside your 'songs' folder. These songs should be in .mp3 format (use an online converter to convert them to mp3 if they aren't). The song files can be named whatever you like - but remember their names, as you'll need them in the ambience.properties file.
+You can place all the songs you wish to use in your music pack inside your 'music' folder. These songs should be in .mp3 format (use an online converter to convert them to mp3 if they aren't). The song files can be named whatever you like - but remember their names, as you'll need them in the ambience.properties file.
 
 # Step 3: The ambience.properties file
 
