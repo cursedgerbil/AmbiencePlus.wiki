@@ -12,4 +12,4 @@ e.g `biome.RoofedForest -> biome.minecraft.dark_forest`
 
 # Overrides
 
-Add overrides if you wish, as that feature is not present in the original mod. More info [here](https://github.com/cursedgerbil/AmbiencePlus/wiki/Adding-Biome-Music#Overrides
+Add overrides if you wish, as that feature is not present in the original mod. More info [here](https://github.com/cursedgerbil/AmbiencePlus/wiki/Adding-Biome-Music#Overrides)
