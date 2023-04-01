@@ -71,3 +71,6 @@ When you add songs to a certain event, you can add as many songs as you like, se
 For example, if I wanted the game to shuffle between the songs "Crescendo", "Waltz", and "Tune" during the night, I would add:
 
 `event.night=Crescendo,Waltz,Tune`
+
+
+Finished! Now you can load up the game and your music pack should work.
