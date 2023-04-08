@@ -16,6 +16,10 @@ This event plays during the end credits sequence after defeating the Ender Drago
 
 This event plays when a boss bar is currently shown on screen.
 
+You can add additional parameters after this event to have specific music for specific boss events.
+Instead of `event.boss=Warzone`, adding `event.boss.entity.minecraft.wither=Warzone` to your properties file will play the Warzone song for just the Wither and not all bosses.
+Use 'entity.(modid).(entityid)' for entities, and 'event.minecraft.raid' for village raids.
+
 # event.dying
 
 This event plays when your health is below 7 (3.5 hearts).
